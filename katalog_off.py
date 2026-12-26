@@ -15,6 +15,12 @@ def number(s,maximum=100):
     except ValueError: pass
 
 shops={}
+categories={}
+def kategoria(tags):
+    for key in reversed(tags.split(',')):
+        label=categories.get(key,{}).get('name',{}).get('pl')
+        if label and len(label)<60: return label
+    return ''
 brands=re.compile(r'\b(tymbark|mlekovita|mlekpol|piatnica|krasnystaw|wawel|wedel|hortex|sokolow|lowicz|polski|polska|kamis|dawtona|morliny|pudliszki|kucharek|polomarket|bonitka|kubus)\b')
 chain=re.compile(r'\b(lidl|biedronka|kaufland|zabka)\b')
 def rows(path):
@@ -69,14 +75,17 @@ def convert(r):
     if match:
         size=float(match[1].replace(',','.'))*{'kg':1000,'l':1000,'cl':10}.get(match[2],1)
         if 0<size<=100000: e['rozmiar']=round(size,3)
-    details=[q]
+    kat=kategoria(r['categories_tags'])
+    details=[kat,q]
     if stores: details.append(stores[:80])
     if region==4: details.append('Brak potwierdzenia sprzedaży w Polsce')
     e['opis']=' · '.join(x for x in details if x)
     if k in shops: e['zrodlo']='Open Food Facts + Open Prices · ODbL'
-    return k,fold(name+' '+stores),json.dumps(e,ensure_ascii=False,separators=(',',':')),region,int(r['unique_scans_n'] or 0)
+    return k,fold(name+' '+stores+' '+kat),json.dumps(e,ensure_ascii=False,separators=(',',':')),region,int(r['unique_scans_n'] or 0)
 
 if __name__=='__main__':
+    if Path('categories.json').exists():
+        categories=json.loads(Path('categories.json').read_text())
     shops=json.loads(Path(sys.argv[2]).read_text()) if len(sys.argv)>2 else {}
     dest=Path(sys.argv[3]) if len(sys.argv)>3 else Path('ProduktyPL.sqlite')
     tmp=dest.with_suffix('.tmp')

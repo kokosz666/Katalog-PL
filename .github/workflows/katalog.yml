@@ -20,7 +20,13 @@ jobs:
         with:
           python-version: '3.12'
       - run: |
-          pip install duckdb==1.3.2
+          pip install duckdb==1.3.2 pymupdf==1.26.5
+          curl -fsSL --retry 3 https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip -o sr.zip
+          unzip -jo sr.zip '*/food.csv' '*/food_nutrient.csv' '*/food_portion.csv'
+          python menu.py
+          python zywnosc.py .
+          sha256sum Zywnosc.sqlite > zywnosc.sha256
+          curl -fsSL --retry 3 https://static.openfoodfacts.org/data/taxonomies/categories.json -o categories.json
           curl -fsSL --retry 3 https://huggingface.co/datasets/openfoodfacts/open-prices/resolve/main/prices.parquet -o prices.parquet
           python sklepy.py prices.parquet stores.json
           curl -fsSL --retry 3 https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz -o off.gz
@@ -28,4 +34,4 @@ jobs:
           sha256sum ProduktyPL.sqlite > sha256.txt
       - env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "v$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" ProduktyPL.sqlite sha256.txt --title "Katalog PL $(date -u +%F)" --notes "Open Food Facts, Open Prices, © OpenStreetMap contributors. ODbL 1.0." --latest
+        run: gh release create "v$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" ProduktyPL.sqlite sha256.txt Zywnosc.sqlite zywnosc.sha256 --title "Katalog PL $(date -u +%F)" --notes "Open Food Facts, Open Prices, © OpenStreetMap contributors. ODbL 1.0. Osobno USDA FoodData Central i wybrane dane menu PL, źródła w README." --latest

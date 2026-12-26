@@ -1,0 +1,31 @@
+name: Katalog PL
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '27 4 * * 1'
+permissions:
+  contents: write
+concurrency: katalog
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install duckdb==1.3.2
+          curl -fsSL --retry 3 https://huggingface.co/datasets/openfoodfacts/open-prices/resolve/main/prices.parquet -o prices.parquet
+          python sklepy.py prices.parquet stores.json
+          curl -fsSL --retry 3 https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz -o off.gz
+          python katalog_off.py off.gz stores.json
+          sha256sum ProduktyPL.sqlite > sha256.txt
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "v$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" ProduktyPL.sqlite sha256.txt --title "Katalog PL $(date -u +%F)" --notes "Open Food Facts, Open Prices, © OpenStreetMap contributors. ODbL 1.0." --latest

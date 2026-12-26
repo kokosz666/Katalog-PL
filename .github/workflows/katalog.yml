@@ -24,6 +24,7 @@ jobs:
           curl -fsSL --retry 3 https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip -o sr.zip
           unzip -jo sr.zip '*/food.csv' '*/food_nutrient.csv' '*/food_portion.csv'
           python menu.py
+          python surowe.py
           python zywnosc.py .
           sha256sum Zywnosc.sqlite > zywnosc.sha256
           curl -fsSL --retry 3 https://static.openfoodfacts.org/data/taxonomies/categories.json -o categories.json

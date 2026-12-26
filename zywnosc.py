@@ -275,10 +275,21 @@ for siec,nazwa,gramy,kcal,b,t,w in json.loads((base/'dania.json').read_text()):
     out.append((-2,record(kod,nazwa+' · '+marka+' Polska',tag,
         *[round(x*100/gramy,3) for x in (kcal,b,t,w)],marka+' Polska · '+data,
         f'Porcja {gramy:g} g · {kcal:g} kcal',{},gramy)))
+for key,(name,en,vals,extra) in json.loads((base/'surowe.json').read_text()).items():
+    terms='surowe surowa surowy przed obróbką '+en
+    if key.startswith('03.'):terms+=' mięso'
+    if 'kurczaka' in name:terms+=' kurczak drobiowe'
+    if key=='03.205':terms+=' pierś filet drobiowy'
+    if 'wieprz' in name:terms+=' wieprzowina'
+    if key=='02.001':terms+=' jajka jaja jajek'
+    out.append((-1,record('pl-no-'+key,name+' · na surowo',terms,*vals,
+        'Matvaretabellen · Norwegia','Przed obróbką · część jadalna',extra)))
 db=sqlite3.connect(sys.argv[2] if len(sys.argv)>2 else 'Zywnosc.sqlite')
 db.execute('drop table if exists produkty')
 db.execute('create table produkty(kod text primary key,szukaj text,etykieta text)')
 db.executemany('insert into produkty values (?,?,?)',[row for rank,row in sorted(out)])
 assert len(out)>=7800 and db.execute("select count(*) from produkty where kod like 'pl-%'").fetchone()[0]>=44
+db.execute('drop table if exists zrodla')
+db.execute("create table zrodla as select 'Matvaretabellen 2026, Norwegian Food Safety Authority, https://www.matvaretabellen.no · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · wybór, tłumaczenie i dostosowanie formatu' as opis")
 db.commit()
 print(len(out),sum(rank==1 for rank,row in out))

@@ -1,0 +1,1185 @@
+{
+ "03.205": [
+  "Filet z piersi kurczaka bez skóry",
+  "Chicken, fillet, without skin, raw",
+  [
+   111,
+   23.0,
+   2.1,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.1,
+   "saturated-fat": 0.5,
+   "sugars": 0.0
+  }
+ ],
+ "03.331": [
+  "Podudzie kurczaka ze skórą",
+  "Chicken, drumstick, with skin, raw",
+  [
+   149,
+   17.2,
+   9.0,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 2.5,
+   "sugars": 0.0
+  }
+ ],
+ "03.334": [
+  "Podudzie kurczaka bez skóry",
+  "Chicken, drumstick, without skin, raw",
+  [
+   115,
+   18.0,
+   4.7,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.3,
+   "saturated-fat": 1.2,
+   "sugars": 0.0
+  }
+ ],
+ "03.225": [
+  "Noga kurczaka ze skórą",
+  "Chicken, leg (thigh and drumstick), with skin, raw",
+  [
+   177,
+   16.9,
+   12.1,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 3.6,
+   "sugars": 0.0
+  }
+ ],
+ "03.332": [
+  "Noga kurczaka bez skóry",
+  "Chicken, leg (thigh and drumstick), without skin, raw",
+  [
+   131,
+   18.0,
+   6.6,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 1.9,
+   "sugars": 0.0
+  }
+ ],
+ "03.330": [
+  "Udko kurczaka ze skórą",
+  "Chicken, thigh (leg without drumstick), with skin, raw",
+  [
+   194,
+   16.7,
+   14.1,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 4.3,
+   "sugars": 0.0
+  }
+ ],
+ "03.333": [
+  "Udko kurczaka bez skóry",
+  "Chicken, thigh (leg without drumstick), without skin, raw",
+  [
+   147,
+   18.0,
+   8.3,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 2.5,
+   "sugars": 0.0
+  }
+ ],
+ "03.366": [
+  "Mięso mielone z kurczaka 8% tłuszczu",
+  "Chicken, minced meat, 8 % fat, raw",
+  [
+   145,
+   18.0,
+   8.1,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 2.2,
+   "sugars": 0.0
+  }
+ ],
+ "03.292": [
+  "Kurczak bez skóry",
+  "Chicken, without skin, raw",
+  [
+   107,
+   20.0,
+   3.0,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 1.0,
+   "sugars": 0.0
+  }
+ ],
+ "03.006": [
+  "Kurczak ze skórą",
+  "Chicken, with skin, raw",
+  [
+   162,
+   18.3,
+   9.9,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 3.1,
+   "sugars": 0.0
+  }
+ ],
+ "03.259": [
+  "Wątróbka drobiowa z kurczaka",
+  "Liver, chicken, raw",
+  [
+   133,
+   19.1,
+   4.1,
+   5.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 1.2,
+   "sugars": 0.0
+  }
+ ],
+ "03.204": [
+  "Pierś z indyka bez skóry",
+  "Turkey, breast, without skin, raw",
+  [
+   114,
+   25.3,
+   1.4,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 0.5,
+   "sugars": 0.0
+  }
+ ],
+ "03.239": [
+  "Indyk bez skóry",
+  "Turkey, without skin, raw",
+  [
+   105,
+   22.6,
+   1.6,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 0.5,
+   "sugars": 0.0
+  }
+ ],
+ "03.128": [
+  "Mięso mielone wieprzowo-wołowe",
+  "Pork and beef, minced meat, raw",
+  [
+   169,
+   18.3,
+   10.7,
+   0.1
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 1.1,
+   "saturated-fat": 3.9,
+   "sugars": 0.1
+  }
+ ],
+ "03.348": [
+  "Mięso mielone wieprzowe 9% tłuszczu",
+  "Pork, minced meat, 9 % fat, raw",
+  [
+   162,
+   19.9,
+   9.1,
+   0.1
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 3.1,
+   "sugars": 0.1
+  }
+ ],
+ "03.208": [
+  "Szynka wieprzowa – zrazowa górna",
+  "Pork, inside round, raw",
+  [
+   115,
+   22.3,
+   2.8,
+   0.2
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.1,
+   "saturated-fat": 1.0,
+   "sugars": 0.2
+  }
+ ],
+ "03.493": [
+  "Szynka wieprzowa – zrazowa dolna",
+  "Pork, silverside, raw",
+  [
+   123,
+   21.0,
+   4.2,
+   0.2
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.1,
+   "saturated-fat": 1.4,
+   "sugars": 0.2
+  }
+ ],
+ "03.083": [
+  "Karkówka wieprzowa – kotlet",
+  "Pork, neck chops, raw",
+  [
+   206,
+   18.3,
+   14.8,
+   0.1
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.1,
+   "saturated-fat": 5.3,
+   "sugars": 0.1
+  }
+ ],
+ "03.090": [
+  "Boczek wieprzowy",
+  "Pork, rib, side bacon, raw",
+  [
+   332,
+   16.7,
+   29.4,
+   0.1
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 10.7,
+   "sugars": 0.1
+  }
+ ],
+ "03.210": [
+  "Schab wieprzowy",
+  "Pork, striploin, raw",
+  [
+   120,
+   23.4,
+   2.9,
+   0.3
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.1,
+   "saturated-fat": 1.0,
+   "sugars": 0.3
+  }
+ ],
+ "03.209": [
+  "Polędwiczka wieprzowa",
+  "Pork, tenderloin, raw",
+  [
+   124,
+   23.0,
+   3.5,
+   0.2
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.1,
+   "saturated-fat": 1.3,
+   "sugars": 0.2
+  }
+ ],
+ "03.123": [
+  "Wątroba wieprzowa",
+  "Liver, pork, raw",
+  [
+   119,
+   21.4,
+   3.4,
+   0.8
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 1.0,
+   "sugars": 0.0
+  }
+ ],
+ "03.397": [
+  "Mięso mielone wołowe 13% tłuszczu",
+  "Beef, minced meat, 13 % fat, without salt and water, raw",
+  [
+   197,
+   19.4,
+   13.2,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 6.4,
+   "sugars": 0.0
+  }
+ ],
+ "03.126": [
+  "Mięso mielone wołowe 4,5% tłuszczu",
+  "Beef, minced meat, 4,5 % fat, raw",
+  [
+   123,
+   20.7,
+   4.5,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.1,
+   "saturated-fat": 1.9,
+   "sugars": 0.0
+  }
+ ],
+ "03.221": [
+  "Łopatka wołowa bez kości",
+  "Beef, clod (shoulder), for roast, without bone, raw",
+  [
+   141,
+   21.0,
+   6.3,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.1,
+   "saturated-fat": 2.5,
+   "sugars": 0.0
+  }
+ ],
+ "03.054": [
+  "Antrykot wołowy",
+  "Beef, rib-eye steak, raw",
+  [
+   186,
+   20.6,
+   11.5,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.1,
+   "saturated-fat": 5.6,
+   "sugars": 0.0
+  }
+ ],
+ "03.066": [
+  "Rostbef wołowy",
+  "Beef, striploin, raw",
+  [
+   118,
+   22.5,
+   3.1,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.1,
+   "saturated-fat": 1.4,
+   "sugars": 0.0
+  }
+ ],
+ "03.058": [
+  "Polędwica wołowa",
+  "Beef, tenderloin, raw",
+  [
+   134,
+   21.8,
+   5.2,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.1,
+   "saturated-fat": 2.5,
+   "sugars": 0.0
+  }
+ ],
+ "03.122": [
+  "Wątroba wołowa",
+  "Liver, beef, raw",
+  [
+   124,
+   20.3,
+   3.2,
+   3.5
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 1.1,
+   "sugars": 0.0
+  }
+ ],
+ "02.001": [
+  "Jajko kurze",
+  "Egg, raw",
+  [
+   149,
+   13.0,
+   10.7,
+   0.3
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.4,
+   "saturated-fat": 3.0,
+   "sugars": 0.3
+  }
+ ],
+ "04.220": [
+  "Łosoś hodowlany",
+  "Salmon, farmed, raw",
+  [
+   223,
+   19.9,
+   15.9,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.1,
+   "saturated-fat": 2.3,
+   "sugars": 0.0
+  }
+ ],
+ "04.015": [
+  "Łosoś oceaniczny",
+  "Salmon, ocean, raw",
+  [
+   182,
+   19.7,
+   11.5,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 1.8,
+   "sugars": 0.0
+  }
+ ],
+ "04.038": [
+  "Dorsz dziki",
+  "Cod, wild, raw",
+  [
+   79,
+   17.4,
+   1.0,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 0.1,
+   "sugars": 0.0
+  }
+ ],
+ "04.326": [
+  "Dorsz hodowlany",
+  "Cod, farmed, raw",
+  [
+   85,
+   20.0,
+   0.5,
+   0.0
+  ],
+  {
+   "fiber": 0.0,
+   "salt": 0.2,
+   "saturated-fat": 0.1,
+   "sugars": 0.0
+  }
+ ],
+ "06.754": [
+  "Pomidor",
+  "Tomato, unspecified, raw",
+  [
+   12,
+   0.4,
+   0.0,
+   2.1
+  ],
+  {
+   "fiber": 1.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 2.1
+  }
+ ],
+ "06.752": [
+  "Pomidorki koktajlowe",
+  "Tomato, small, cherry, imported, raw",
+  [
+   17,
+   0.6,
+   0.2,
+   2.5
+  ],
+  {
+   "fiber": 1.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 2.5
+  }
+ ],
+ "06.038": [
+  "Czosnek",
+  "Garlic, raw",
+  [
+   106,
+   7.9,
+   0.6,
+   16.3
+  ],
+  {
+   "fiber": 2.0,
+   "salt": 0.0,
+   "saturated-fat": 0.1,
+   "sugars": 1.6
+  }
+ ],
+ "06.042": [
+  "Cebula",
+  "Onion, Norwegian, raw",
+  [
+   30,
+   1.0,
+   0.0,
+   4.4
+  ],
+  {
+   "fiber": 4.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 4.4
+  }
+ ],
+ "06.036": [
+  "Marchew",
+  "Carrot, Norwegian, raw",
+  [
+   25,
+   0.0,
+   0.0,
+   5.3
+  ],
+  {
+   "fiber": 2.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 5.3
+  }
+ ],
+ "06.010": [
+  "Ogórek",
+  "Cucumber, Norwegian, raw",
+  [
+   9,
+   0.8,
+   0.0,
+   1.3
+  ],
+  {
+   "fiber": 0.4,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 1.3
+  }
+ ],
+ "06.003": [
+  "Ziemniaki jesienne",
+  "Potatoes, autumn, raw",
+  [
+   72,
+   1.7,
+   0.1,
+   15.3
+  ],
+  {
+   "fiber": 2.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 2.9
+  }
+ ],
+ "06.001": [
+  "Ziemniaki młode",
+  "Potatoes, early, raw",
+  [
+   54,
+   1.5,
+   0.1,
+   11.2
+  ],
+  {
+   "fiber": 1.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 2.6
+  }
+ ],
+ "06.136": [
+  "Batat",
+  "Sweet potato, raw",
+  [
+   80,
+   1.6,
+   0.1,
+   16.8
+  ],
+  {
+   "fiber": 3.0,
+   "salt": 0.1,
+   "saturated-fat": 0.0,
+   "sugars": 4.2
+  }
+ ],
+ "06.748": [
+  "Brokuł",
+  "Broccoli, unspecified, raw",
+  [
+   26,
+   2.9,
+   0.0,
+   2.2
+  ],
+  {
+   "fiber": 3.0,
+   "salt": 0.1,
+   "saturated-fat": 0.0,
+   "sugars": 2.2
+  }
+ ],
+ "06.853": [
+  "Kalafior",
+  "Cauliflower, raw",
+  [
+   20,
+   1.7,
+   0.0,
+   2.4
+  ],
+  {
+   "fiber": 2.0,
+   "salt": 0.1,
+   "saturated-fat": 0.0,
+   "sugars": 2.4
+  }
+ ],
+ "06.085": [
+  "Cukinia",
+  "Squash, zucchini, raw",
+  [
+   17,
+   1.3,
+   0.1,
+   2.2
+  ],
+  {
+   "fiber": 1.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 2.2
+  }
+ ],
+ "06.064": [
+  "Szpinak",
+  "Spinach, raw",
+  [
+   17,
+   2.8,
+   0.0,
+   0.1
+  ],
+  {
+   "fiber": 3.0,
+   "salt": 0.1,
+   "saturated-fat": 0.0,
+   "sugars": 0.1
+  }
+ ],
+ "06.062": [
+  "Pieczarki",
+  "Mushroom, common, raw",
+  [
+   17,
+   2.3,
+   0.1,
+   0.1
+  ],
+  {
+   "fiber": 4.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 0.1
+  }
+ ],
+ "06.126": [
+  "Boczniaki",
+  "Mushroom, oyster, raw",
+  [
+   27,
+   2.0,
+   0.4,
+   2.6
+  ],
+  {
+   "fiber": 2.0,
+   "salt": 0.0,
+   "saturated-fat": 0.1,
+   "sugars": 2.6
+  }
+ ],
+ "06.116": [
+  "Kurki",
+  "Mushroom, chantherelle, raw",
+  [
+   17,
+   2.0,
+   0.6,
+   0.4
+  ],
+  {
+   "fiber": 0.8,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 0.4
+  }
+ ],
+ "06.057": [
+  "Burak",
+  "Beetroot, Norwegian, raw",
+  [
+   49,
+   1.6,
+   0.2,
+   8.9
+  ],
+  {
+   "fiber": 3.0,
+   "salt": 0.1,
+   "saturated-fat": 0.1,
+   "sugars": 8.8
+  }
+ ],
+ "06.093": [
+  "Kapusta czerwona",
+  "Cabbage, red, raw",
+  [
+   23,
+   1.3,
+   0.0,
+   3.4
+  ],
+  {
+   "fiber": 2.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 3.4
+  }
+ ],
+ "06.037": [
+  "Kapusta biała",
+  "Cabbage, white, Norwegian, raw",
+  [
+   27,
+   1.2,
+   0.0,
+   4.5
+  ],
+  {
+   "fiber": 2.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 4.5
+  }
+ ],
+ "06.040": [
+  "Kapusta pekińska",
+  "Cabbage, Chinese, Norwegian, raw",
+  [
+   15,
+   1.1,
+   0.1,
+   1.8
+  ],
+  {
+   "fiber": 1.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 1.8
+  }
+ ],
+ "06.059": [
+  "Sałata lodowa",
+  "Lettuce, Iceberg, raw",
+  [
+   12,
+   1.0,
+   0.0,
+   1.8
+  ],
+  {
+   "fiber": 0.6,
+   "salt": 0.0,
+   "sugars": 1.8
+  }
+ ],
+ "06.034": [
+  "Szczypiorek",
+  "Chives, raw",
+  [
+   26,
+   2.7,
+   0.4,
+   1.3
+  ],
+  {
+   "fiber": 3.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 1.3
+  }
+ ],
+ "06.108": [
+  "Imbir",
+  "Ginger, root, raw",
+  [
+   50,
+   1.8,
+   0.8,
+   8.1
+  ],
+  {
+   "fiber": 2.0,
+   "salt": 0.0,
+   "saturated-fat": 0.2,
+   "sugars": 1.7
+  }
+ ],
+ "06.284": [
+  "Por",
+  "Leek, raw",
+  [
+   29,
+   1.5,
+   0.0,
+   3.8
+  ],
+  {
+   "fiber": 4.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 3.8
+  }
+ ],
+ "06.050": [
+  "Natka pietruszki",
+  "Parsley, herb, Norwegian, raw",
+  [
+   32,
+   3.1,
+   0.4,
+   1.6
+  ],
+  {
+   "fiber": 5.0,
+   "salt": 0.1,
+   "saturated-fat": 0.0,
+   "sugars": 1.6
+  }
+ ],
+ "06.051": [
+  "Pietruszka korzeń",
+  "Parsley root, Norwegian, raw",
+  [
+   46,
+   1.7,
+   0.3,
+   7.3
+  ],
+  {
+   "fiber": 4.0,
+   "salt": 0.1,
+   "saturated-fat": 0.1,
+   "sugars": 5.6
+  }
+ ],
+ "06.054": [
+  "Rzodkiewka",
+  "Radish, Norwegian, raw",
+  [
+   16,
+   0.7,
+   0.1,
+   2.5
+  ],
+  {
+   "fiber": 1.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 2.4
+  }
+ ],
+ "06.047": [
+  "Papryka zielona",
+  "Sweet pepper, green, raw",
+  [
+   21,
+   0.8,
+   0.3,
+   2.8
+  ],
+  {
+   "fiber": 2.0,
+   "salt": 0.0,
+   "saturated-fat": 0.1,
+   "sugars": 2.7
+  }
+ ],
+ "06.048": [
+  "Papryka czerwona",
+  "Sweet pepper, red, raw",
+  [
+   26,
+   0.8,
+   0.2,
+   4.2
+  ],
+  {
+   "fiber": 2.0,
+   "salt": 0.0,
+   "saturated-fat": 0.1,
+   "sugars": 4.2
+  }
+ ],
+ "06.088": [
+  "Papryka żółta lub pomarańczowa",
+  "Sweet pepper, yellow/orange, raw",
+  [
+   26,
+   0.5,
+   0.2,
+   5.0
+  ],
+  {
+   "fiber": 1.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 5.0
+  }
+ ],
+ "06.115": [
+  "Papryczka chili czerwona",
+  "Pepper, chili, red, raw",
+  [
+   35,
+   1.9,
+   0.4,
+   5.3
+  ],
+  {
+   "fiber": 2.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 5.3
+  }
+ ],
+ "06.524": [
+  "Awokado",
+  "Avocado, raw",
+  [
+   191,
+   1.8,
+   19.6,
+   0.4
+  ],
+  {
+   "fiber": 3.0,
+   "salt": 0.0,
+   "saturated-fat": 3.4,
+   "sugars": 0.4
+  }
+ ],
+ "06.525": [
+  "Banan",
+  "Banana, raw",
+  [
+   88,
+   1.1,
+   0.2,
+   19.7
+  ],
+  {
+   "fiber": 2.0,
+   "salt": 0.0,
+   "saturated-fat": 0.1,
+   "sugars": 15.4
+  }
+ ],
+ "06.758": [
+  "Jabłko",
+  "Apple, unspecified, raw",
+  [
+   46,
+   0.0,
+   0.0,
+   10.1
+  ],
+  {
+   "fiber": 3.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 10.0
+  }
+ ],
+ "06.760": [
+  "Gruszka",
+  "Pear, unspecified, raw",
+  [
+   44,
+   0.4,
+   0.1,
+   8.8
+  ],
+  {
+   "fiber": 3.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 8.8
+  }
+ ],
+ "06.667": [
+  "Borówki amerykańskie",
+  "Blueberries, American, raw",
+  [
+   61,
+   0.3,
+   0.3,
+   12.5
+  ],
+  {
+   "fiber": 3.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 12.4
+  }
+ ],
+ "06.502": [
+  "Jagody",
+  "Blueberries, raw",
+  [
+   51,
+   1.0,
+   0.9,
+   7.5
+  ],
+  {
+   "fiber": 5.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 7.5
+  }
+ ],
+ "06.503": [
+  "Maliny",
+  "Raspberries, raw",
+  [
+   29,
+   1.1,
+   0.4,
+   3.2
+  ],
+  {
+   "fiber": 4.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 3.2
+  }
+ ],
+ "06.504": [
+  "Truskawki",
+  "Strawberries, raw",
+  [
+   34,
+   0.5,
+   0.2,
+   6.6
+  ],
+  {
+   "fiber": 2.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 6.6
+  }
+ ],
+ "06.517": [
+  "Ananas",
+  "Pineapple, raw",
+  [
+   44,
+   0.1,
+   0.1,
+   10.1
+  ],
+  {
+   "fiber": 1.0,
+   "salt": 0.0,
+   "saturated-fat": 0.0,
+   "sugars": 10.1
+  }
+ ]
+}
